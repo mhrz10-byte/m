@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>شجرة الجذر — لعبة العربية للصف الثالث</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<style id="original-fonts">
+/* arabic */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtnKer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtlqer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtl6er0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtmaer&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtnKer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtlqer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtl6er0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtmaer&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtnKer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtlqer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtl6er0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtmaer&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtnKer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtlqer0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtl6er0-E&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Baloo Bhaijaan 2';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=zYXDKUwuEqdVGqM8tPDdAA_Y-_bMKo1EhQd2tWxo8TyjSsHzDXqx4W-ENxpTSMwtmaer&skey=4d6e60756ab902b1&v=v21) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2sz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2Mz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2oz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* hebrew */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2wz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2Az_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd24z_Q&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2sz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2Mz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2oz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* hebrew */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2wz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2Az_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd24z_Q&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* arabic */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2sz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2Mz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2oz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* hebrew */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2wz_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd2Az_f2c&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/l/font?kit=iJWsBXyIfDnIV5PNhY1KTN7Z-Yh-B4jXW23Ejxp2lpBPO4Lgd24z_Q&skey=cee854e66788286d&v=v31) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+</style>
+<style>
+:root{
+  --sky1:#bfeaff; --sky2:#e8fbff; --ink:#173b2a; --muted:#4a6b5a;
+  --card:#ffffff; --line:#d7ecd9; --leaf:#2fa84f; --leaf2:#57c96b; --leafdark:#1d7a38;
+  --sun:#ffc93c; --coral:#ff7a59; --pink:#ff8fb2; --violet:#7c6bd9; --blue:#2f9be8;
+  --soil:#8a5a33; --soil2:#6e4423; --bg:#f2fbf0; --shadow:0 10px 28px rgba(23,90,50,.14);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --sky1:#12314d; --sky2:#1b4a5e; --ink:#eaf7ee; --muted:#b9d8c2;
+    --card:#173527; --line:#2a5740; --bg:#0e2419; --shadow:0 10px 28px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{overflow-x:hidden}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+body{margin:0;font-family:"Rubik",system-ui,sans-serif;background:var(--bg);color:var(--ink);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+h1,h2,h3,.display{font-family:"Baloo Bhaijaan 2","Rubik",sans-serif;line-height:1.25}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(180deg,var(--sky1),var(--sky2) 78%);overflow:hidden;position:relative}
+.hero-inner{padding:34px 0 0;text-align:center;position:relative;z-index:2}
+.badge{display:inline-block;background:var(--card);border:2px solid var(--line);border-radius:999px;
+  padding:6px 18px;font-weight:700;color:var(--leafdark);font-size:1rem;box-shadow:var(--shadow)}
+@media(prefers-color-scheme:dark){.badge{color:#8fe6a8}}
+.hero h1{font-size:clamp(2.6rem,9vw,4.6rem);margin:14px 0 4px;font-weight:800;color:var(--leafdark)}
+@media(prefers-color-scheme:dark){.hero h1{color:#9be8ae}}
+.hero h1 .hl{color:var(--coral)}
+.hero p.lead{font-size:clamp(1.1rem,3.4vw,1.45rem);margin:6px auto 20px;max-width:640px;color:var(--ink);font-weight:500}
+.sun{position:absolute;top:26px;inset-inline-start:5%;width:74px;height:74px;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,#ffe58a,var(--sun));box-shadow:0 0 0 14px rgba(255,201,60,.25),0 0 44px rgba(255,201,60,.55);z-index:1}
+.cloud{position:absolute;background:#fff;opacity:.92;border-radius:999px;z-index:1}
+.cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.c1{top:44px;inset-inline-end:6%;width:104px;height:34px;animation:drift 9s ease-in-out infinite alternate}
+.c1::before{width:48px;height:48px;top:-24px;inset-inline-start:16px}
+.c1::after{width:36px;height:36px;top:-16px;inset-inline-end:14px}
+.c2{top:128px;inset-inline-start:9%;width:78px;height:26px;opacity:.75;animation:drift 12s ease-in-out infinite alternate-reverse}
+.c2::before{width:36px;height:36px;top:-18px;inset-inline-start:12px}
+.c2::after{width:26px;height:26px;top:-11px;inset-inline-end:10px}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-26px)}}
+@media(prefers-reduced-motion:reduce){.cloud,.leaf-btn{animation:none!important}html{scroll-behavior:auto}}
+.steps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:0 0 8px}
+.step{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:10px 16px;
+  display:flex;align-items:center;gap:10px;font-weight:700;box-shadow:var(--shadow);font-size:1.02rem}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;
+  font-family:"Baloo Bhaijaan 2";font-size:1.15rem;flex:none}
+.step:nth-child(2) .n{background:var(--coral)} .step:nth-child(3) .n{background:var(--violet)}
+.hills{display:block;width:100%;margin-top:14px}
+
+/* ---------- score bar ---------- */
+.scorebar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--card) 92%,transparent);
+  backdrop-filter:blur(8px);border-bottom:2px solid var(--line)}
+.scorebar .wrap{display:flex;align-items:center;gap:10px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:7px;background:var(--bg);border:2px solid var(--line);
+  border-radius:999px;padding:5px 14px;font-weight:700;font-size:1rem;min-height:40px}
+.pill .star{color:#f5a623;font-size:1.2rem;line-height:1}
+.garden-dots{display:flex;gap:5px;margin-inline-start:auto;align-items:center;font-weight:700;color:var(--muted);font-size:.95rem}
+.dot{width:16px;height:16px;border-radius:50% 50% 50% 4px;background:var(--line);transform:rotate(45deg);transition:background .3s}
+.dot.on{background:var(--leaf2)}
+
+/* ---------- sections ---------- */
+section{padding:34px 0 6px}
+.sec-head{text-align:center;margin-bottom:18px}
+.sec-head h2{font-size:clamp(1.7rem,5vw,2.4rem);margin:0;font-weight:800}
+.sec-head p{color:var(--muted);margin:6px auto 0;max-width:560px;font-size:1.08rem}
+
+/* root picker */
+.roots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.root-btn{background:var(--card);border:3px solid var(--line);border-radius:20px;padding:14px 8px 12px;
+  text-align:center;color:var(--ink);transition:transform .15s,border-color .15s;box-shadow:var(--shadow)}
+.root-btn:hover{transform:translateY(-3px)}
+.root-btn .letters{font-family:"Baloo Bhaijaan 2";font-size:1.9rem;font-weight:800;letter-spacing:.06em;color:var(--leafdark)}
+@media(prefers-color-scheme:dark){.root-btn .letters{color:#9be8ae}}
+.root-btn .theme{display:block;color:var(--muted);font-weight:700;margin-top:2px}
+.root-btn[aria-pressed="true"]{border-color:var(--leaf);background:linear-gradient(180deg,color-mix(in srgb,var(--leaf2) 16%,var(--card)),var(--card))}
+.root-btn .done{font-size:.85rem;color:var(--leaf);font-weight:700;visibility:hidden}
+.root-btn.visited .done{visibility:visible}
+
+/* ---------- tree scene ---------- */
+.scene{margin-top:20px;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:3px solid var(--line);
+  background:linear-gradient(180deg,var(--sky1),var(--sky2) 62%,#cdeecb 62.2%,#a8dd9e)}
+@media(prefers-color-scheme:dark){.scene{background:linear-gradient(180deg,var(--sky1),var(--sky2) 62%,#1d4a30 62.2%,#163c26)}}
+.canopy{position:relative;margin:26px auto 0;max-width:680px;padding:34px 22px 26px;
+  background:radial-gradient(circle at 30% 25%,#6fd67e,#2fa84f 62%,#238544);
+  border-radius:48% 52% 46% 54%/58% 60% 40% 42%;box-shadow:inset 0 -18px 30px rgba(0,0,0,.16),inset 0 14px 24px rgba(255,255,255,.25)}
+.canopy::before,.canopy::after{content:"";position:absolute;border-radius:50%;background:inherit;z-index:0}
+.canopy::before{width:46%;height:72%;top:-16%;inset-inline-start:4%}
+.canopy::after{width:42%;height:66%;top:-12%;inset-inline-end:5%}
+.leaves{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.leaf-btn{border:none;color:#123d22;font-family:"Baloo Bhaijaan 2";font-weight:800;
+  font-size:clamp(1.25rem,4.6vw,1.7rem);padding:14px 20px 12px;min-height:56px;
+  border-radius:60% 8px 60% 8px;box-shadow:0 5px 0 rgba(0,0,0,.18);transition:transform .15s;
+  display:inline-flex;flex-direction:column;align-items:center;gap:0;line-height:1.2}
+.leaf-btn small{font-family:"Rubik";font-size:.78rem;font-weight:700;opacity:.75}
+.leaf-btn:hover{transform:scale(1.07) rotate(-1.5deg)}
+.leaf-btn[aria-pressed="true"]{outline:4px solid #fff;transform:scale(1.1) rotate(-2deg)}
+.leaf-btn:nth-child(5n+1){background:#ffe58a}.leaf-btn:nth-child(5n+2){background:#ffd3e2}
+.leaf-btn:nth-child(5n+3){background:#c9ecff}.leaf-btn:nth-child(5n+4){background:#fff3d6}
+.leaf-btn:nth-child(5n+5){background:#e4dcff}
+.trunk-zone{position:relative;height:118px}
+.trunk{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:64px;height:104px;
+  background:linear-gradient(90deg,var(--soil2),var(--soil) 45%,#a06a3b);border-radius:14px 14px 6px 6px}
+.branch{position:absolute;bottom:104px;left:50%;width:12px;height:64px;background:var(--soil);border-radius:8px;transform-origin:bottom center}
+.branch.b1{transform:translateX(-4px) rotate(38deg)} .branch.b2{transform:translateX(-8px) rotate(-38deg)}
+.branch.b3{transform:translateX(-6px) rotate(4deg);height:76px}
+.soil{position:absolute;bottom:0;left:0;right:0;height:44px;background:linear-gradient(180deg,#9c6a3d,var(--soil2));
+  border-radius:50% 50% 0 0/100% 100% 0 0;display:flex;align-items:center;justify-content:center}
+.soil .rootletters{color:#ffe9c9;font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:1.35rem;letter-spacing:.35em;padding-inline-start:.35em}
+.rootlines{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);width:200px;height:26px;pointer-events:none}
+
+/* word card */
+.word-card{margin-top:18px;background:var(--card);border:3px solid var(--line);border-radius:26px;
+  padding:22px;box-shadow:var(--shadow);display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center}
+.word-pic{width:96px;height:96px;border-radius:26px;display:grid;place-items:center;font-size:3.2rem;
+  background:linear-gradient(160deg,#fff3d6,#ffe0ec);border:3px dashed var(--sun)}
+.word-main h3{font-size:clamp(2rem,7vw,2.9rem);margin:0;font-weight:800;color:var(--leafdark)}
+@media(prefers-color-scheme:dark){.word-main h3{color:#9be8ae}}
+.word-main .kind{display:inline-block;background:color-mix(in srgb,var(--violet) 16%,var(--card));color:var(--violet);
+  font-weight:700;border-radius:999px;padding:2px 14px;font-size:.95rem;margin-inline-start:8px;vertical-align:middle}
+@media(prefers-color-scheme:dark){.word-main .kind{color:#c9bfff}}
+.word-main p{margin:6px 0;font-size:1.15rem}
+.word-main .meaning{font-weight:700}
+.word-main .example{color:var(--muted)}
+.word-main .example b{color:var(--ink)}
+.listen-btn{background:var(--coral);color:#fff;border:none;border-radius:999px;padding:14px 22px;
+  font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:1.15rem;box-shadow:0 5px 0 #d65336;min-height:56px}
+.listen-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #d65336}
+@media(max-width:640px){
+  .word-card{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .word-pic{width:84px;height:84px}
+}
+
+/* ---------- games ---------- */
+.game-tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.tab{background:var(--card);border:3px solid var(--line);border-radius:999px;padding:10px 22px;
+  font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:1.12rem;color:var(--ink);min-height:52px}
+.tab[aria-selected="true"]{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.game{background:var(--card);border:3px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow);text-align:center}
+.game .q-label{color:var(--muted);font-weight:700;margin:0}
+.game .q{font-family:"Baloo Bhaijaan 2";font-size:clamp(1.5rem,5.4vw,2.1rem);font-weight:800;margin:8px auto 18px;max-width:640px}
+.game .q .blank{display:inline-block;min-width:92px;border-bottom:5px dotted var(--coral);color:transparent}
+.choices{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.choice{background:var(--bg);border:3px solid var(--line);border-radius:20px;padding:14px 26px;
+  font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:1.45rem;color:var(--ink);min-height:62px;transition:transform .12s}
+.choice:hover{transform:translateY(-2px)}
+.choice.correct{background:#d9f6df;border-color:var(--leaf);color:#145c2a}
+.choice.wrong{background:#ffe1da;border-color:var(--coral);color:#8f2d16;animation:shake .35s}
+.choice:disabled{opacity:.85;cursor:default}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(6px)}75%{transform:translateX(-6px)}}
+.feedback{min-height:2.2em;font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:1.3rem;margin:16px 0 4px}
+.feedback.good{color:var(--leaf)} .feedback.bad{color:var(--coral)}
+.next-btn{background:var(--violet);color:#fff;border:none;border-radius:999px;padding:12px 30px;
+  font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:1.15rem;box-shadow:0 5px 0 #5546a8;min-height:54px;display:none}
+.next-btn.show{display:inline-block}
+.next-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #5546a8}
+
+/* ---------- certificate ---------- */
+.cert{background:linear-gradient(160deg,#fff8e6,#ffeef5);border:4px dashed var(--sun);border-radius:28px;
+  padding:28px 22px;text-align:center;color:#4a3419;box-shadow:var(--shadow)}
+.cert h2{margin:0;font-size:clamp(1.7rem,5vw,2.3rem);color:#b97b0e}
+.cert p{font-size:1.12rem;margin:8px auto;max-width:520px}
+.cert .name-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.cert input{font-family:"Baloo Bhaijaan 2";font-size:1.25rem;font-weight:700;text-align:center;
+  border:3px solid var(--sun);border-radius:999px;padding:12px 22px;min-height:56px;width:min(320px,100%);
+  background:#fff;color:#4a3419}
+.cert .make{background:var(--sun);border:none;border-radius:999px;padding:12px 28px;color:#5c3d05;
+  font-family:"Baloo Bhaijaan 2";font-weight:800;font-size:1.15rem;box-shadow:0 5px 0 #d9a41f;min-height:56px}
+.cert-out{margin-top:18px;display:none}
+.cert-out.show{display:block}
+.cert-out .big-name{font-family:"Baloo Bhaijaan 2";font-size:clamp(2rem,8vw,3rem);font-weight:800;color:#1d7a38;margin:4px 0}
+.cert-out .stars-line{font-size:1.6rem;letter-spacing:.2em;color:#f5a623}
+.cert-out .msg{font-weight:700;font-size:1.15rem}
+
+/* ---------- footer ---------- */
+footer{margin-top:44px;background:linear-gradient(180deg,#1d7a38,#145c2a);color:#eaffef;
+  padding:30px 16px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center}
+footer .tree-line{font-size:1.5rem;margin:0 0 8px}
+footer .credits{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+footer .credit{background:rgba(255,255,255,.13);border:2px solid rgba(255,255,255,.35);border-radius:18px;padding:12px 26px;min-width:min(280px,100%)}
+footer .credit .role{display:block;font-size:.98rem;opacity:.85;font-weight:700}
+footer .credit .name{font-family:"Baloo Bhaijaan 2";font-size:1.5rem;font-weight:800}
+footer .small{opacity:.85;margin:16px 0 0;font-size:1rem}
+
+/* falling leaves confetti */
+.fall-leaf{position:fixed;top:-40px;z-index:60;pointer-events:none;font-size:26px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(340deg);opacity:.9}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="cloud c1" aria-hidden="true"></div>
+  <div class="cloud c2" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <span class="badge">لغتي العربية · الصف الثالث الابتدائي</span>
+    <h1>شجرة <span class="hl">الجذر</span></h1>
+    <p class="lead">من جذرٍ صغيرٍ من ثلاثة أحرف… تولد كلماتٌ كثيرة! المسِي أوراق الشجرة، واسمعي الكلمات، ثم العبي واجمعي النجوم.</p>
+    <div class="steps">
+      <div class="step"><span class="n">١</span> اختاري جذراً</div>
+      <div class="step"><span class="n">٢</span> المسِي الأوراق واسمعي</div>
+      <div class="step"><span class="n">٣</span> العبي واجمعي النجوم</div>
+    </div>
+  </div>
+  <svg class="hills" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true" style="height:64px">
+    <path d="M0,60 Q300,0 620,48 T1200,36 V90 H0 Z" fill="#8fd694"></path>
+    <path d="M0,78 Q360,26 760,66 T1200,58 V90 H0 Z" fill="#57c96b"></path>
+  </svg>
+</header>
+
+<div class="scorebar" role="status" aria-label="نجومي وتقدمي">
+  <div class="wrap">
+    <span class="pill"><span class="star" aria-hidden="true">★</span> نجومي: <b id="stars">٠</b></span>
+    <span class="pill">كلمات اكتشفتُها: <b id="found">١</b> من ٣٠</span>
+    <span class="garden-dots" aria-label="أشجار زرتها">حديقتي <span id="dots" style="display:flex;gap:5px"></span></span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section aria-labelledby="pick-title">
+    <div class="sec-head">
+      <h2 id="pick-title">اختاري شجرتك</h2>
+      <p>كل شجرة لها جذر من ثلاثة أحرف، وفروعها كلمات من عائلة واحدة.</p>
+    </div>
+    <div class="roots" id="roots" role="group" aria-label="اختيار الجذر"></div>
+
+    <div class="scene">
+      <div class="canopy"><div class="leaves" id="leaves"><button type="button" class="leaf-btn" aria-pressed="false">كَتَبَ<small>فعل</small></button><button type="button" class="leaf-btn" aria-pressed="false">كاتِبَة<small>اسم</small></button><button type="button" class="leaf-btn" aria-pressed="true">كِتاب<small>اسم</small></button><button type="button" class="leaf-btn" aria-pressed="false">مَكْتَبَة<small>اسم</small></button><button type="button" class="leaf-btn" aria-pressed="false">مَكْتوب<small>اسم</small></button></div></div>
+      <div class="trunk-zone" aria-hidden="true">
+        <div class="branch b1"></div><div class="branch b2"></div><div class="branch b3"></div>
+        <div class="trunk"></div>
+        <svg class="rootlines" viewBox="0 0 200 26"><path d="M100,0 C80,10 50,16 22,24 M100,0 C100,10 100,18 100,25 M100,0 C120,10 150,16 178,24" stroke="#5d3a1c" stroke-width="5" fill="none" stroke-linecap="round"></path></svg>
+        <div class="soil"><span class="rootletters" id="soilLetters">ك ت ب</span></div>
+      </div>
+    </div>
+
+    <article class="word-card" aria-live="polite">
+      <div class="word-pic" id="wPic" aria-hidden="true">📖</div>
+      <div class="word-main">
+        <h3><span id="wWord">كِتاب</span><span class="kind" id="wKind">اسم</span></h3>
+        <p class="meaning" id="wMeaning">معناها: صفحات كثيرة نقرأ فيها ونتعلم.</p>
+        <p class="example" id="wExample">مثال: <b>أقرأ الكِتابَ كلَّ مساء.</b></p>
+      </div>
+      <button class="listen-btn" id="listenBtn" type="button">🔊 اسمعي الكلمة</button>
+    </article>
+  </section>
+
+  <section aria-labelledby="games-title">
+    <div class="sec-head">
+      <h2 id="games-title">وقت اللعب والتحدي</h2>
+      <p>كل إجابة صحيحة تمنحك نجمة. هل تجمعين نجوماً كثيرة؟</p>
+    </div>
+    <div class="game-tabs" role="tablist" aria-label="الألعاب">
+      <button class="tab" role="tab" aria-selected="true" data-game="guess" type="button">خمّني الكلمة</button>
+      <button class="tab" role="tab" aria-selected="false" data-game="cloze" type="button">أكملي الجملة</button>
+      <button class="tab" role="tab" aria-selected="false" data-game="odd" type="button">من الغريبة؟</button>
+    </div>
+    <div class="game">
+      <p class="q-label" id="qLabel">ما الكلمة التي معناها:</p>
+      <p class="q" id="qText">«التي تعلّمنا في المدرسة.»</p>
+      <div class="choices" id="choices"><button type="button" class="choice">عِلْم</button><button type="button" class="choice">مُعَلِّمَة</button><button type="button" class="choice">مَلْعَب</button></div>
+      <p class="feedback" id="feedback" aria-live="polite"></p>
+      <button class="next-btn" id="nextBtn" type="button">السؤال التالي ←</button>
+    </div>
+  </section>
+
+  <section aria-labelledby="cert-title" style="padding-bottom:10px">
+    <div class="cert">
+      <h2 id="cert-title">🏆 شهادة بطلات العربية</h2>
+      <p>اكتبي اسمك هنا، وسنصنع لك شهادة بعدد نجومك في شجرة الجذر.</p>
+      <div class="name-row">
+        <label class="sr-only" for="nameInput">اسم الطالبة</label>
+        <input id="nameInput" type="text" placeholder="اكتبي اسمك هنا" maxlength="40" autocomplete="off">
+        <button class="make" id="certBtn" type="button">اصنعي شهادتي</button>
+      </div>
+      <div class="cert-out" id="certOut">
+        <p style="margin:0;font-weight:700">تُمنح هذه الشهادة إلى البطلة</p>
+        <p class="big-name" id="certName"></p>
+        <p class="stars-line" id="certStars" aria-hidden="true"></p>
+        <p class="msg" id="certMsg"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="tree-line" aria-hidden="true">🌳 📚 🌳</p>
+  <div class="credits">
+    <div class="credit"><span class="role">المعلمة</span><span class="name">فاطمة راشد الصبحي</span></div>
+    <div class="credit"><span class="role">المديرة</span><span class="name">مريم الرويثي</span></div>
+  </div>
+  <p class="small">ابتكار «شجرة الجذر» لتعليم اللغة العربية — الصف الثالث الابتدائي</p>
+</footer>
+
+<script>
+var DATA = [
+ {root:"ك ت ب", theme:"شجرة الكتابة", words:[
+  {w:"كَتَبَ", kind:"فعل", pic:"✏️", meaning:"رسم الحروف والكلمات بالقلم.", ex:"كَتَبَتْ نورةُ الدرسَ في دفترها."},
+  {w:"كاتِبَة", kind:"اسم", pic:"👩‍💻", meaning:"التي تكتب القصص والكلمات.", ex:"الكاتِبَةُ تكتب قصةً جميلة."},
+  {w:"كِتاب", kind:"اسم", pic:"📖", meaning:"صفحات كثيرة نقرأ فيها ونتعلم.", ex:"أقرأ الكِتابَ كلَّ مساء."},
+  {w:"مَكْتَبَة", kind:"اسم", pic:"🏫", meaning:"مكان فيه كتب كثيرة نقرأها ونستعيرها.", ex:"زرنا المَكْتَبَةَ مع معلمتنا."},
+  {w:"مَكْتوب", kind:"اسم", pic:"✉️", meaning:"كلام كُتب على الورق، مثل الرسالة.", ex:"وصلني مَكْتوبٌ من صديقتي."}
+ ]},
+ {root:"ع ل م", theme:"شجرة العلم", words:[
+  {w:"تَعَلَّمَ", kind:"فعل", pic:"💡", meaning:"عرف شيئاً جديداً لم يكن يعرفه.", ex:"تَعَلَّمَتْ سارةُ القراءةَ بسرعة."},
+  {w:"مُعَلِّمَة", kind:"اسم", pic:"👩‍🏫", meaning:"التي تعلّمنا في المدرسة.", ex:"مُعَلِّمَتي تحبّنا وتساعدنا."},
+  {w:"عالِمَة", kind:"اسم", pic:"🔬", meaning:"التي تعرف أشياء كثيرة وتكتشف الجديد.", ex:"العالِمَةُ تكتشف أسرار النجوم."},
+  {w:"مَعْلومَة", kind:"اسم", pic:"🧠", meaning:"شيء جديد نعرفه ونتذكره.", ex:"عندي مَعْلومَةٌ جديدة عن الطيور."},
+  {w:"عِلْم", kind:"اسم", pic:"🌍", meaning:"معرفة الأشياء وفهمها.", ex:"العِلْمُ نورٌ يهدينا."}
+ ]},
+ {root:"ل ع ب", theme:"شجرة اللعب", words:[
+  {w:"لَعِبَ", kind:"فعل", pic:"⚽", meaning:"تسلى ومرح مع الأصدقاء.", ex:"لَعِبَتْ هيا بالكرة في الحديقة."},
+  {w:"لاعِبَة", kind:"اسم", pic:"🏃‍♀️", meaning:"التي تلعب في فريق أو مباراة.", ex:"اللاعِبَةُ سريعة وقوية."},
+  {w:"لُعْبَة", kind:"اسم", pic:"🧸", meaning:"شيء نلعب به مثل الدمية.", ex:"لُعْبَتي المفضلة دبٌّ صغير."},
+  {w:"مَلْعَب", kind:"اسم", pic:"🏟️", meaning:"مكان واسع نلعب فيه الرياضة.", ex:"نلعب في المَلْعَبِ وقت الفسحة."},
+  {w:"أَلْعاب", kind:"اسم", pic:"🎲", meaning:"لعبات كثيرة مختلفة.", ex:"عندي أَلْعابٌ كثيرة في غرفتي."}
+ ]},
+ {root:"ر س م", theme:"شجرة الرسم", words:[
+  {w:"رَسَمَ", kind:"فعل", pic:"🎨", meaning:"صنع صورة بالقلم والألوان.", ex:"رَسَمَتْ لينا وردةً حمراء."},
+  {w:"رَسّامَة", kind:"اسم", pic:"👩‍🎨", meaning:"التي ترسم صوراً جميلة.", ex:"الرَّسّامَةُ ترسم البحر والسماء."},
+  {w:"رَسْمَة", kind:"اسم", pic:"🖼️", meaning:"صورة رسمناها على الورق.", ex:"رَسْمَتي فيها شجرة وشمس."},
+  {w:"مَرْسَم", kind:"اسم", pic:"🖌️", meaning:"مكان ترسم فيه الرسامة لوحاتها.", ex:"في المَرْسَمِ ألوان كثيرة."},
+  {w:"رُسوم", kind:"اسم", pic:"🌈", meaning:"صور ورسمات كثيرة.", ex:"رُسومُ الكتاب ملوّنة وجميلة."}
+ ]},
+ {root:"ق ر أ", theme:"شجرة القراءة", words:[
+  {w:"قَرَأَ", kind:"فعل", pic:"👀", meaning:"نظر إلى الكلمات ونطقها وفهمها.", ex:"قَرَأَتْ مريمُ القصةَ بصوت جميل."},
+  {w:"قارِئَة", kind:"اسم", pic:"📚", meaning:"التي تحب قراءة الكتب.", ex:"أنا قارِئَةٌ أحب القصص."},
+  {w:"قِراءَة", kind:"اسم", pic:"🔖", meaning:"فعل القراءة، وهي مفتاح العلم.", ex:"القِراءَةُ تجعلنا أذكياء."},
+  {w:"مَقْروء", kind:"اسم", pic:"📄", meaning:"كلام قرأناه من كتاب أو ورقة.", ex:"النصُّ المَقْروءُ كان عن العصفور."},
+  {w:"اِقْرَأْ", kind:"فعل أمر", pic:"☝️", meaning:"كلمة نطلب بها من شخص أن يقرأ.", ex:"قالت المعلمة: اِقْرَأْ الدرسَ."}
+ ]},
+ {root:"ز ر ع", theme:"شجرة الزراعة", words:[
+  {w:"زَرَعَ", kind:"فعل", pic:"🌱", meaning:"وضع البذرة في التراب لتنمو.", ex:"زَرَعَتْ جدتي الطماطم في الحديقة."},
+  {w:"زارِعَة", kind:"اسم", pic:"👩‍🌾", meaning:"التي تزرع النباتات وتعتني بها.", ex:"الزارِعَةُ تسقي النبات كل يوم."},
+  {w:"مَزْرَعَة", kind:"اسم", pic:"🚜", meaning:"أرض كبيرة نزرع فيها الخضار والفواكه.", ex:"زرنا المَزْرَعَةَ ورأينا الأبقار."},
+  {w:"زَرْع", kind:"اسم", pic:"🌾", meaning:"النبات الأخضر الذي ينمو في الأرض.", ex:"الزَّرْعُ أخضر وجميل في الربيع."},
+  {w:"مَزْروع", kind:"اسم", pic:"🥕", meaning:"نبات زرعناه فكبر وصار طعاماً.", ex:"الجزر المَزْروعُ في حديقتنا لذيذ."}
+ ]}
+];
+
+var CLOZE = [
+ {q:"أقرأ ______ كلَّ مساء قبل النوم.", a:"الكِتابَ", opts:["الكِتابَ","المَلْعَبَ","الزَّرْعَ"]},
+ {q:"نلعب بالكرة في ______ وقت الفسحة.", a:"المَلْعَبِ", opts:["المَلْعَبِ","المَكْتَبَةِ","المَرْسَمِ"]},
+ {q:"زرنا ______ واستعرنا قصصاً جميلة.", a:"المَكْتَبَةَ", opts:["المَكْتَبَةَ","المَزْرَعَةَ","اللُّعْبَةَ"]},
+ {q:"______ تحبّنا وتعلّمنا في المدرسة.", a:"مُعَلِّمَتي", opts:["مُعَلِّمَتي","لُعْبَتي","رَسْمَتي"]},
+ {q:"رسمتُ ______ فيها شجرة وشمس.", a:"رَسْمَةً", opts:["رَسْمَةً","مَعْلومَةً","قِراءَةً"]},
+ {q:"______ تجعلنا أذكياء ونحب الكتب.", a:"القِراءَةُ", opts:["القِراءَةُ","اللُّعْبَةُ","المَزْرَعَةُ"]},
+ {q:"سقت الزارعةُ ______ فكبر وصار أخضر.", a:"الزَّرْعَ", opts:["الزَّرْعَ","الكِتابَ","المَكْتوبَ"]},
+ {q:"عندي ______ جديدة عن الطيور.", a:"مَعْلومَةٌ", opts:["مَعْلومَةٌ","لاعِبَةٌ","زارِعَةٌ"]},
+ {q:"وصلني ______ من صديقتي في البريد.", a:"مَكْتوبٌ", opts:["مَكْتوبٌ","مَلْعَبٌ","مَرْسَمٌ"]},
+ {q:"أنا ______ أحب قراءة القصص.", a:"قارِئَةٌ", opts:["قارِئَةٌ","رَسّامَةٌ","عالِمَةٌ"]}
+];
+
+var PRAISE = ["أحسنتِ يا بطلة! 🌟","رائع! إجابة صحيحة 🎉","ممتاز! أنتِ نجمة العربية ⭐","برافو عليكِ! 👏","عبقرية! واصلي التقدم 🌈"];
+var AR_NUM = ["٠","١","٢","٣","٤","٥","٦","٧","٨","٩"];
+function arNum(n){ return String(n).split("").map(function(d){return AR_NUM[+d];}).join(""); }
+function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;} return a; }
+function pick(a){ return a[Math.floor(Math.random()*a.length)]; }
+
+var stars = 0, discovered = {}, visitedRoots = {};
+var currentRoot = 0, currentWord = null;
+
+var rootsEl = document.getElementById("roots"), leavesEl = document.getElementById("leaves");
+var dotsEl = document.getElementById("dots");
+
+DATA.forEach(function(r,i){
+  var b=document.createElement("button");
+  b.type="button"; b.className="root-btn"; b.setAttribute("aria-pressed", i===0?"true":"false");
+  b.innerHTML = '<span class="letters">'+r.root+'</span><span class="theme">'+r.theme+'</span><span class="done">✓ زرتُ هذه الشجرة</span>';
+  b.addEventListener("click",function(){ selectRoot(i); });
+  rootsEl.appendChild(b);
+  var d=document.createElement("span"); d.className="dot"; dotsEl.appendChild(d);
+});
+
+function updateScore(){
+  document.getElementById("stars").textContent = arNum(stars);
+  document.getElementById("found").textContent = arNum(Object.keys(discovered).length);
+  Array.prototype.forEach.call(dotsEl.children,function(d,i){ d.classList.toggle("on", !!visitedRoots[i]); });
+  Array.prototype.forEach.call(rootsEl.children,function(b,i){ b.classList.toggle("visited", !!visitedRoots[i]); });
+}
+
+function selectRoot(i){
+  currentRoot = i; visitedRoots[i] = true;
+  Array.prototype.forEach.call(rootsEl.children,function(b,j){ b.setAttribute("aria-pressed", j===i?"true":"false"); });
+  document.getElementById("soilLetters").textContent = DATA[i].root;
+  leavesEl.innerHTML = "";
+  DATA[i].words.forEach(function(word,j){
+    var b=document.createElement("button");
+    b.type="button"; b.className="leaf-btn"; b.setAttribute("aria-pressed","false");
+    b.innerHTML = word.w + "<small>" + word.kind + "</small>";
+    b.addEventListener("click",function(){ showWord(i,j,b); speak(word.w); });
+    leavesEl.appendChild(b);
+  });
+  showWord(i, 2, leavesEl.children[2]);
+  updateScore();
+}
+
+function showWord(ri, wi, btn){
+  var word = DATA[ri].words[wi]; currentWord = word;
+  Array.prototype.forEach.call(leavesEl.children,function(b){ b.setAttribute("aria-pressed","false"); });
+  if(btn) btn.setAttribute("aria-pressed","true");
+  document.getElementById("wPic").textContent = word.pic;
+  document.getElementById("wWord").textContent = word.w;
+  document.getElementById("wKind").textContent = word.kind;
+  document.getElementById("wMeaning").textContent = "معناها: " + word.meaning;
+  document.getElementById("wExample").innerHTML = "مثال: <b></b>";
+  document.querySelector("#wExample b").textContent = word.ex;
+  discovered[ri+"-"+wi] = true; updateScore();
+}
+
+/* speech */
+function speak(text){
+  try{
+    if(!("speechSynthesis" in window)) return;
+    window.speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text.replace(/[ً-ٰٟ]/g,""));
+    u.lang = "ar-SA"; u.rate = 0.82; u.pitch = 1.1;
+    var vs = window.speechSynthesis.getVoices().filter(function(v){return v.lang && v.lang.indexOf("ar")===0;});
+    if(vs.length) u.voice = vs[0];
+    window.speechSynthesis.speak(u);
+  }catch(e){}
+}
+document.getElementById("listenBtn").addEventListener("click",function(){
+  if(currentWord) speak(currentWord.w + ". " + currentWord.ex);
+});
+
+/* gentle chime */
+var audioCtx = null;
+function chime(good){
+  try{
+    audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
+    if(audioCtx.state==="suspended") audioCtx.resume();
+    var notes = good ? [659,784,1047] : [330,262];
+    notes.forEach(function(f,i){
+      var o=audioCtx.createOscillator(), g=audioCtx.createGain();
+      o.type="sine"; o.frequency.value=f;
+      g.gain.setValueAtTime(.0001,audioCtx.currentTime+i*.13);
+      g.gain.exponentialRampToValueAtTime(.18,audioCtx.currentTime+i*.13+.03);
+      g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+i*.13+.34);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(audioCtx.currentTime+i*.13); o.stop(audioCtx.currentTime+i*.13+.4);
+    });
+  }catch(e){}
+}
+function leafRain(){
+  var icons=["🍃","🌸","⭐","🍂","🌼"];
+  for(var i=0;i<16;i++){
+    var s=document.createElement("span");
+    s.className="fall-leaf"; s.textContent=pick(icons);
+    s.style.left=(Math.random()*96)+"vw";
+    s.style.animationDuration=(1.6+Math.random()*1.6)+"s";
+    s.style.fontSize=(20+Math.random()*18)+"px";
+    document.body.appendChild(s);
+    (function(el){ setTimeout(function(){el.remove();},3600); })(s);
+  }
+}
+
+/* ---------- games ---------- */
+var game = "guess", answered = false, clozeIdx = -1;
+var qLabel=document.getElementById("qLabel"), qText=document.getElementById("qText"),
+    choicesEl=document.getElementById("choices"), feedback=document.getElementById("feedback"),
+    nextBtn=document.getElementById("nextBtn");
+
+function allWords(){ var out=[]; DATA.forEach(function(r,ri){ r.words.forEach(function(w){ out.push({root:ri,word:w}); }); }); return out; }
+
+function newQuestion(){
+  answered=false; feedback.textContent=""; feedback.className="feedback";
+  nextBtn.classList.remove("show"); choicesEl.innerHTML="";
+  var opts=[], answer="";
+  if(game==="guess"){
+    var pool=allWords(), target=pick(pool);
+    qLabel.textContent="ما الكلمة التي معناها:";
+    qText.textContent="«"+target.word.meaning+"»";
+    answer=target.word.w;
+    var others=shuffle(pool.filter(function(x){return x.word.w!==answer;})).slice(0,2).map(function(x){return x.word.w;});
+    opts=shuffle([answer].concat(others));
+  } else if(game==="cloze"){
+    var idx; do{ idx=Math.floor(Math.random()*CLOZE.length); }while(idx===clozeIdx);
+    clozeIdx=idx; var c=CLOZE[idx];
+    qLabel.textContent="اختاري الكلمة المناسبة لإكمال الجملة:";
+    qText.innerHTML="";
+    c.q.split("______").forEach(function(part,i,arr){
+      qText.appendChild(document.createTextNode(part));
+      if(i<arr.length-1){ var b=document.createElement("span"); b.className="blank"; b.textContent="؟؟؟"; qText.appendChild(b); }
+    });
+    answer=c.a; opts=shuffle(c.opts);
+  } else {
+    var ri=Math.floor(Math.random()*DATA.length);
+    var family=shuffle(DATA[ri].words).slice(0,3).map(function(w){return w.w;});
+    var stranger=pick(allWords().filter(function(x){return x.root!==ri;})).word.w;
+    qLabel.textContent="ثلاث كلمات من عائلة الجذر ( "+DATA[ri].root+" ) وواحدة غريبة…";
+    qText.textContent="أيُّ كلمةٍ هي الغريبة؟";
+    answer=stranger; opts=shuffle(family.concat([stranger]));
+  }
+  opts.forEach(function(o){
+    var b=document.createElement("button");
+    b.type="button"; b.className="choice"; b.textContent=o;
+    b.addEventListener("click",function(){ answerChoice(b,o,answer); });
+    choicesEl.appendChild(b);
+  });
+}
+
+function answerChoice(btn, chosen, answer){
+  if(answered) return;
+  if(chosen===answer){
+    answered=true; stars++; updateScore();
+    btn.classList.add("correct");
+    Array.prototype.forEach.call(choicesEl.children,function(b){ b.disabled=true; });
+    feedback.textContent=pick(PRAISE)+"  (+١ نجمة)";
+    feedback.className="feedback good";
+    nextBtn.classList.add("show");
+    chime(true); leafRain(); speak(chosen);
+  } else {
+    btn.classList.add("wrong"); btn.disabled=true;
+    feedback.textContent="حاولي مرة أخرى يا بطلة، أنتِ قريبة! 💪";
+    feedback.className="feedback bad";
+    chime(false);
+  }
+}
+nextBtn.addEventListener("click",newQuestion);
+Array.prototype.forEach.call(document.querySelectorAll(".tab"),function(t){
+  t.addEventListener("click",function(){
+    game=t.getAttribute("data-game");
+    Array.prototype.forEach.call(document.querySelectorAll(".tab"),function(x){ x.setAttribute("aria-selected", x===t?"true":"false"); });
+    newQuestion();
+  });
+});
+
+/* ---------- certificate ---------- */
+document.getElementById("certBtn").addEventListener("click",function(){
+  var name=document.getElementById("nameInput").value.trim();
+  var out=document.getElementById("certOut");
+  if(!name){
+    document.getElementById("nameInput").focus();
+    document.getElementById("nameInput").placeholder="اكتبي اسمك أولاً يا بطلة";
+    return;
+  }
+  document.getElementById("certName").textContent=name;
+  var shown=Math.min(stars,10);
+  document.getElementById("certStars").textContent = stars===0 ? "☆ ☆ ☆" : ("★ ".repeat(shown)).trim();
+  var found=Object.keys(discovered).length;
+  var msg;
+  if(stars>=10) msg="نجمة العربية الذهبية! جمعتِ "+arNum(stars)+" نجمة واكتشفتِ "+arNum(found)+" كلمة. فخورون بكِ جداً!";
+  else if(stars>=5) msg="بطلة رائعة! جمعتِ "+arNum(stars)+" نجوم واكتشفتِ "+arNum(found)+" كلمة من أشجار الجذور.";
+  else if(stars>0) msg="بداية جميلة يا بطلة! جمعتِ "+arNum(stars)+" نجمة واكتشفتِ "+arNum(found)+" كلمة. واصلي اللعب لتكبر حديقتك!";
+  else msg="اكتشفتِ "+arNum(found)+" كلمة! العبي في التحديات واجمعي النجوم ثم عودي لشهادتك.";
+  document.getElementById("certMsg").textContent=msg;
+  out.classList.add("show");
+  leafRain(); chime(true);
+  speak("أحسنت يا " + name);
+});
+
+selectRoot(0);
+newQuestion();
+</script>
+
+
+</body></html>
